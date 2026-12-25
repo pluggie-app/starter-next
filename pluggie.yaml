@@ -1,0 +1,14 @@
+# The collections this kit needs, as config-as-code (spec 62).
+# Apply with: pluggie config apply -f pluggie.yaml
+version: 1
+content:
+  version: 1
+  collections:
+    todos:
+      displayName: Todos
+      fields:
+        - { name: title, type: text, label: Title, max: 300, required: true }
+        - { name: done, type: boolean, label: Done }
+        - { name: owner, type: text, label: Owner, max: 100, required: true, indexed: true }
+      publicWrite: false
+      access: { read: owner, write: owner, ownerField: owner }
