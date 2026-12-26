@@ -1,8 +1,9 @@
 {
-  "name": "{{name}}",
+  "name": "starter-next",
   "version": "0.1.0",
   "private": true,
   "description": "A Next.js (App Router) app on Pluggie: sign-in, a signed-in page and a live todos list.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.12"
@@ -12,10 +13,11 @@
     "build": "next build",
     "start": "next start",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check": "npm run build && npm run typecheck && npm test"
   },
   "dependencies": {
-    "@pluggie/sdk": "^0.1.0",
+    "@pluggie/sdk": "https://github.com/pluggie-app/pluggie-sdk-js/releases/download/v0.1.0/pluggie-sdk-0.1.0.tgz",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",

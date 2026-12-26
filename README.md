@@ -1,4 +1,4 @@
-# {{name}}
+# starter-next
 
 A Next.js (App Router) app on Pluggie, in TypeScript strict. It is the thin `next` kit: the SDK
 (`@pluggie/sdk/client`) installed and wired, email-and-password sign-in with sign-up, confirm code
@@ -7,7 +7,8 @@ creates that collection. Delete the example page and start your app.
 
 ## Five minutes
 
-1. Create the app: `npx create-pluggie-app my-app --template next`, or `pluggie init my-app --kit next`.
+1. Create the app: `git clone https://github.com/pluggie-app/starter-next my-app`, or
+   `pluggie init my-app --kit next`.
 2. Create the collections: `pluggie config apply -f pluggie.yaml`. It makes `todos`, readable and
    writable by the signed-in owner only.
 3. Mint a publishable key for the environment: `pluggie tokens create --scope delivery`. It starts
@@ -38,7 +39,7 @@ creates that collection. Delete the example page and start your app.
 - `client.collection(name).upload(file, { field, entryId })`: store a file as an asset.
 - `client.services.*`: every service operation an end user may call, typed (chat, subscriptions,
   analytics, ai).
-- The demo apps in `demos/`: full use cases built on this kit.
+- The [demo apps](https://github.com/pluggie-app/demos): full use cases built on this kit.
 
 ## Folder structure
 
@@ -63,3 +64,7 @@ creates that collection. Delete the example page and start your app.
 ## API reference
 
 On your Pluggie site (`https://pluggie.app`, or your own origin): [`/docs/api`](https://pluggie.app/docs/api) and `/docs/api/<service id>`; OpenAPI at `/api-reference/openapi/all.json`; Postman at `/api-reference/postman/all.postman_collection.json` with `/api-reference/postman/pluggie.postman_environment.json` (set `baseUrl` and `token` to your own).
+
+## License
+
+MIT

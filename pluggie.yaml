@@ -1,4 +1,4 @@
-# The collections this kit needs, as config-as-code (spec 62).
+# The collections this kit needs, as config-as-code.
 # Apply with: pluggie config apply -f pluggie.yaml
 version: 1
 content:
