@@ -14,7 +14,8 @@
     "start": "next start",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "check": "npm run build && npm run typecheck && npm test"
+    "lint": "oxlint --deny-warnings",
+    "check": "npm run lint && npm run build && npm run typecheck && npm test"
   },
   "dependencies": {
     "@pluggie/sdk": "https://github.com/pluggie-app/pluggie-sdk-js/releases/download/v0.1.0/pluggie-sdk-0.1.0.tgz",
@@ -27,6 +28,7 @@
     "@types/node": "24.19.2",
     "@types/react": "19.3.1",
     "@types/react-dom": "19.3.0",
+    "oxlint": "1.99.0",
     "typescript": "6.0.3",
     "vitest": "5.1.1"
   }
